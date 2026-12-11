@@ -380,10 +380,11 @@ h2 {
 }
 
 .quality-item .icon {
-    font-size: 2rem;
+    width: 2rem;
+    height: 2rem;
     color: var(--primary-color);
     display: block;
-    margin-bottom: 0.5rem;
+    margin: 0 auto 0.5rem;
 }
 
 .quality-item:hover .icon {
@@ -437,9 +438,12 @@ h2 {
 }
 
 .flag {
-    font-size: 2.5rem;
+    display: block;
+    width: 2.5rem;
+    height: auto;
     margin-right: 1rem;
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+    flex-shrink: 0;
 }
 
 .language-info h4 {
@@ -485,8 +489,15 @@ h2 {
 }
 
 .service-icon {
-    font-size: 3rem;
     margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.service-icon svg {
+    display: block;
+    width: 3rem;
+    height: 3rem;
+    margin: 0 auto;
 }
 
 .service-card h3 {
@@ -1263,7 +1274,7 @@ svg {
     }
     
     .flag {
-        font-size: 2rem;
+        width: 2rem;
         margin-right: 0.8rem;
     }
     
@@ -1353,7 +1364,6 @@ svg {
 }
 
 .contact-icon {
-    font-size: 1.6rem;
     min-width: 50px;
     height: 50px;
     display: flex;
@@ -1361,6 +1371,12 @@ svg {
     justify-content: center;
     background: var(--accent-color);
     border-radius: 50%;
+}
+
+.contact-icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--primary-color);
 }
 
 .contact-item h3 {
