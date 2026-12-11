@@ -380,8 +380,8 @@ h2 {
 }
 
 .quality-item .icon {
-    width: 2rem;
-    height: 2rem;
+    width: 1.5rem;
+    height: 1.5rem;
     color: var(--primary-color);
     display: block;
     margin: 0 auto 0.5rem;
@@ -439,7 +439,7 @@ h2 {
 
 .flag {
     display: block;
-    width: 2.5rem;
+    width: 2rem;
     height: auto;
     margin-right: 1rem;
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
@@ -495,8 +495,8 @@ h2 {
 
 .service-icon svg {
     display: block;
-    width: 3rem;
-    height: 3rem;
+    width: 2rem;
+    height: 2rem;
     margin: 0 auto;
 }
 
@@ -1089,16 +1089,21 @@ svg {
 }
 
 .social-icon {
-    font-size: 2.5rem;
-    margin-right: 1.5rem;
-    width: 60px;
-    height: 60px;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    width: 48px;
+    height: 48px;
     background: var(--accent-color);
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 12px;
     transition: var(--transition);
+}
+
+.social-icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
 }
 
 .social-link:hover .social-icon {
@@ -1274,7 +1279,7 @@ svg {
     }
     
     .flag {
-        width: 2rem;
+        width: 1.75rem;
         margin-right: 0.8rem;
     }
     
@@ -1374,8 +1379,8 @@ svg {
 }
 
 .contact-icon svg {
-    width: 1.5rem;
-    height: 1.5rem;
+    width: 1.25rem;
+    height: 1.25rem;
     color: var(--primary-color);
 }
 
