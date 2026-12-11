@@ -24,21 +24,6 @@
         </image:image>
     </url>
     
-    <!-- Páginas legales -->
-    <url>
-        <loc>https://www.beatriztumedicadefamilia.es/aviso-legal.html</loc>
-        <lastmod>2026-02-13</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    
-    <url>
-        <loc>https://www.beatriztumedicadefamilia.es/politica-privacidad.html</loc>
-        <lastmod>2026-02-13</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    
     <!-- Mapa del sitio para secciones principales (opcional) -->
     <url>
         <loc>https://www.beatriztumedicadefamilia.es/sitemap.xml</loc>
